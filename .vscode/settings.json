@@ -1,0 +1,27 @@
+{
+    "java.project.sourcePaths": [
+        "src"
+    ],
+    "java.project.outputPath": "bin",
+    "java.format.settings.profile": "GoogleStyle",
+    "java.project.referencedLibraries": [
+        "c:\\Users\\Leowa\\OneDrive - 365education\\Documenter\\Leo\\Visual Studio\\CalculatorAd\\CalcV2\\lib\\gson-2.10.1.jar",
+        "c:\\Users\\Leowa\\OneDrive - 365education\\Documenter\\Leo\\Visual Studio\\CalculatorAd\\CalcV2\\lib\\big-math-2.3.2.jar"
+    ],
+    "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx4G -Xms100m -Xlog:disable",
+
+    // Optional: Set your Java Home if you have multiple JDKs or a non-standard path
+    // "java.home": "/path/to/your/jdk-11",
+    // Optional: Configure specific runtimes for different projects or versions
+    // "java.configuration.runtimes": [
+    //     {
+    //         "name": "JavaSE-11",
+    //         "path": "/usr/lib/jvm/java-11-openjdk",
+    //         "default": true
+    //     },
+    //     {
+    //         "name": "JavaSE-17",
+    //         "path": "/usr/lib/jvm/java-17-openjdk",
+    //     }
+    // ]
+}

@@ -1,0 +1,105 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "NumberKeypad",
+            "request": "launch",
+            "mainClass": "GUI.NumberKeypad",
+            "projectName": "CalcV3_375f52db"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "CalcV3_375f52db"
+        },
+        {
+            "type": "java",
+            "name": "DisplayListenerPanel",
+            "request": "launch",
+            "mainClass": "GUI.DisplayListenerPanel",
+            "projectName": "CalcV3_578986bb"
+        },
+        {
+            "type": "java",
+            "name": "FunctionKeypad",
+            "request": "launch",
+            "mainClass": "GUI.FunctionKeypad",
+            "projectName": "CalcV3_578986bb"
+        },
+        {
+            "type": "java",
+            "name": "NumberKeypad",
+            "request": "launch",
+            "mainClass": "GUI.NumberKeypad",
+            "projectName": "CalcV3_578986bb"
+        },
+        {
+            "type": "java",
+            "name": "Keypad",
+            "request": "launch",
+            "mainClass": "GUI.Keypad",
+            "projectName": "CalcV3_578986bb"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "CalcV3_578986bb"
+        },
+        {
+            "type": "java",
+            "name": "Utilities",
+            "request": "launch",
+            "mainClass": "BackEnd.Calculator.Utilities",
+            "projectName": "CalcV2_578986ba"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "CalcV2_375f52da"
+        },
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "App",
+            "request": "launch",
+            "mainClass": "App",
+            "projectName": "CalcV2_578986ba"
+        },
+        {
+            "type": "java",
+            "name": "DisplayPanel",
+            "request": "launch",
+            "mainClass": "GUI.DisplayPanel",
+            "projectName": "CalcV2_578986ba"
+        },
+        {
+            "type": "java",
+            "name": "Drawtester",
+            "request": "launch",
+            "mainClass": "Old.Drawtester",
+            "projectName": "CalcV2_578986ba"
+        },
+        {
+            "type": "java",
+            "name": "EquationSolver_Old",
+            "request": "launch",
+            "mainClass": "Old.EquationSolver_Old",
+            "projectName": "CalcV2_578986ba"
+        }
+    ]
+}
