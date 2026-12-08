@@ -2,8 +2,6 @@
 
 this is an experimental calculator and graphing tool
 
-during the installation it might appear an error that a log file could not be found, so then refer to an older release
-
 
 ## values that have been tested and should work
 /*
