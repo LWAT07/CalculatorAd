@@ -23,9 +23,9 @@ import javax.swing.JOptionPane;
 public class FileIO {
 
     private static SaveFile saveFile;
-    private static final String DATA_FILE_LOCATION = "C://ProgramData//CalculatorAd";
-    private static final String DATA_FILE_PATH = "C://ProgramData//CalculatorAd//DataFile.json";
-    private static final String ERROR_LOG_FILE_PATH = "C://ProgramData//CalculatorAd//ErrorLog.txt";
+    private static final String DATA_FILE_LOCATION = "userData";
+    private static final String DATA_FILE_PATH = "userData/DataFile.json";
+    private static final String ERROR_LOG_FILE_PATH = "userData/ErrorLog.txt";
 
     public static void begin() {
         Gson gson = new Gson();

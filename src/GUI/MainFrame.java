@@ -1,4 +1,4 @@
-//JPackage -i Export --main-jar CalcV1.jar --icon Export/Icon.ico --app-version 0.28 --vendor LEOWA --win-shortcut --win-dir-chooser --name CalculatorAd
+//jpackage  --type app-image -i Export --main-jar CalculatorAd.jar --icon Export/Icon.ico --app-version 0.29 --vendor LEOWA --name CalculatorAdv0.29p
 package GUI;
 
 import BackEnd.*;
