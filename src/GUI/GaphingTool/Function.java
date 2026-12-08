@@ -280,7 +280,6 @@ public class Function extends JPanel{
     }
 
     private void setText(String equation) {
-        System.out.println(equation);
         if(frame.getGraphFrame()!=null){ 
             all:
             for(Function f: frame.getGraphFrame().getFunctions()){
@@ -297,11 +296,9 @@ public class Function extends JPanel{
                 }
             }
         }
-        System.out.println(equation);
         if (!equation.contains(")=")) {
             equation = name + "(x)=" + equation;
         }
-        System.out.println(equation);
         if (equation.endsWith("(x)=")) {
             finalEquation = "";
         } else if ((equation + "  ").substring(1).startsWith("(x)=") && Character.isAlphabetic((equation + " ").charAt(0))) {
@@ -324,7 +321,6 @@ public class Function extends JPanel{
         } else {
             finalEquation = "";
         }
-        System.out.println(equation);
     }
 
     public void paintTemp(Graphics g, double sizeOfOne, Point zeroPoint, long lastComputeTime) {

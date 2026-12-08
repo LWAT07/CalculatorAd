@@ -204,7 +204,7 @@ public class OptionsPanel extends JPanel{
                 showLogButton.addActionListener(l->{
                     try {
                         Runtime runtime = Runtime.getRuntime();
-                        runtime.exec("C:\\Windows\\notepad.exe C://ProgramData//CalculatorAd//ErrorLog.txt");
+                        runtime.exec("C:\\Windows\\notepad.exe userData/ErrorLog.txt");
                     } catch (IOException ex) {
                         JOptionPane.showMessageDialog(frame, "unknown Error while opening notepad\ncheck if notepad is installed correctly", "Error", JOptionPane.ERROR_MESSAGE);
                     }
@@ -215,7 +215,7 @@ public class OptionsPanel extends JPanel{
                 showSaveButton.addActionListener(l->{
                     try {
                         Runtime runtime = Runtime.getRuntime();
-                        runtime.exec("C:\\Windows\\notepad.exe C://ProgramData//CalculatorAd//DataFile.json");
+                        runtime.exec("C:\\Windows\\notepad.exe userData/DataFile.json");
                     } catch (IOException ex) {
                         JOptionPane.showMessageDialog(frame, "unknown Error while opening notepad\ncheck if notepad is installed correctly", "Error", JOptionPane.ERROR_MESSAGE);
                     }

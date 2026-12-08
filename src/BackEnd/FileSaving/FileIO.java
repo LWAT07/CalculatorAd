@@ -66,20 +66,20 @@ public class FileIO {
                 case 0 -> {
                     try {
                         Runtime runtime = Runtime.getRuntime();
-                        runtime.exec("C:\\Windows\\notepad.exe C://ProgramData//CalculatorAd//DataFile.json");
+                        runtime.exec("C:\\Windows\\notepad.exe userData/DataFile.json");
                     } catch (IOException ex) {
                         JOptionPane.showMessageDialog(null,
-                                "unknown Error while opening notepad\ncheck if notepad is installed correctly\nAdress of File: C:/ProgramData/CalculatorAd/DataFile.json",
+                                "unknown Error while opening notepad\ncheck if notepad is installed correctly\nAdress of File: userData/DataFile.json",
                                 "Error", JOptionPane.ERROR_MESSAGE);
                     }
                 }
                 case 1 -> {
                     try {
                         Runtime runtime = Runtime.getRuntime();
-                        runtime.exec("C:\\Windows\\notepad.exe C://ProgramData//CalculatorAd//ErrorLog.txt");
+                        runtime.exec("C:\\Windows\\notepad.exe userData/ErrorLog.txt");
                     } catch (IOException ex) {
                         JOptionPane.showMessageDialog(null,
-                                "unknown Error while opening notepad\ncheck if notepad is installed correctly\nAdress of File: C:/ProgramData/CalculatorAd/DataFile.json",
+                                "unknown Error while opening notepad\ncheck if notepad is installed correctly\nAdress of File: userData/DataFile.json",
                                 "Error", JOptionPane.ERROR_MESSAGE);
                     }
                 }
@@ -212,7 +212,7 @@ public class FileIO {
         if (choice == 0) {
             try {
                 Runtime runtime = Runtime.getRuntime();
-                runtime.exec("C:\\Windows\\notepad.exe C://ProgramData//CalculatorAd//ErrorLog.txt");
+                runtime.exec("C:\\Windows\\notepad.exe userData/ErrorLog.txt");
             } catch (IOException ex) {
                 System.err.println(
                         "There is no hope left, Unknown error while handling unknown error to write unknown error to log file, \n please give up in life it's not worth to try again, it is only getting worse");
