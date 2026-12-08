@@ -29,12 +29,13 @@ public class FileIO {
 
     public static void begin() {
         Gson gson = new Gson();
-        try {
+        /* try {
             checkFiles();
         } catch (Exception e) {
-            writeToLogFile(e, " [ Fileinput Error ] : ");
-            return;
-        }
+            createContentFileAndDirectory();
+            //writeToLogFile(e, " [ Fileinput Error ] : ");
+            //return;
+        } */
         saveFile = gson.fromJson(getContentFromFile(), SaveFile.class);
     }
 
