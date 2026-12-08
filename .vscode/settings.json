@@ -6,7 +6,9 @@
     "java.format.settings.profile": "GoogleStyle",
     "java.project.referencedLibraries": [
         "c:\\Users\\Leowa\\OneDrive - 365education\\Documenter\\Leo\\Visual Studio\\CalculatorAd\\CalcV2\\lib\\gson-2.10.1.jar",
-        "c:\\Users\\Leowa\\OneDrive - 365education\\Documenter\\Leo\\Visual Studio\\CalculatorAd\\CalcV2\\lib\\big-math-2.3.2.jar"
+        "c:\\Users\\Leowa\\OneDrive - 365education\\Documenter\\Leo\\Visual Studio\\CalculatorAd\\CalcV2\\lib\\big-math-2.3.2.jar",
+        "lib/big-math-2.3.2.jar",
+        "lib/gson-2.10.1.jar"
     ],
     "java.jdt.ls.vmargs": "-XX:+UseParallelGC -XX:GCTimeRatio=4 -XX:AdaptiveSizePolicyWeight=90 -Dsun.zip.disableMemoryMapping=true -Xmx4G -Xms100m -Xlog:disable",
 
