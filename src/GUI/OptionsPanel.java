@@ -231,7 +231,7 @@ public class OptionsPanel extends JPanel{
             scrollPane.getVerticalScrollBar().setUnitIncrement(5);
         this.add(scrollPane);
 
-        hintLabel=new JLabel("<html>Try 'Ans314Ans' for a little Game!<br>Use RST to reset or clear history<br><br>If you find bugs, send me a mail: watgen.leo@gmail.com");
+        hintLabel=new JLabel("<html>Try 'Ans314Ans' for a little Game!<br>Use RST to reset or clear history<br><br>If you find bugs, please open an issue on GitHub");
         hintLabel.setHorizontalAlignment(SwingConstants.CENTER);
         hintLabel.setVerticalAlignment(SwingConstants.BOTTOM);
         this.add(hintLabel);
